@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VCS Lab Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 id="title">VCS Lab Project</h1>
+    <p class="subtitle">A simple page for practicing Git workflows.</p>
+    <p class="subtitle small">Versioned with Git</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Greeting</h2>
+      <p id="greeting">Hello!</p>
+      <button id="btnGreet">Change greeting</button>
+    </section>
+
+    <section class="card">
+      <h2>Contact form</h2>
+      <form id="contactForm">
+        <label>
+          Name
+          <input id="name" type="text" placeholder="Your name" />
+        </label>
+        <label>
+          Email
+          <input id="email" type="email" placeholder="name@example.com" />
+        </label>
+        <button type="submit">Send</button>
+        <p id="formMsg" class="msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
